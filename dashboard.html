@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Dashboard</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body onload="greeting()">
+        <div class="navbar">
+            <div><b>SITTA UT</b></div>
+            <div>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="stok.html">Stok</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="#" onclick="logout()">Logout</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 id="greeting"></h2>
+
+            <div class="grid">
+                <div class="menu-card" onclick="location.href = 'stok.html'">
+                    📦 Informasi Bahan Ajar
+                </div>
+
+                <div
+                    class="menu-card"
+                    onclick="location.href = 'tracking.html'"
+                >
+                    🚚 Tracking Pengiriman
+                </div>
+
+                <div class="menu-card" onclick="menuLaporan()">📊 Laporan</div>
+
+                <div class="menu-card">🕓 Histori Transaksi</div>
+            </div>
+        </div>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

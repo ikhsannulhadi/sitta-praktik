@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Tracking</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <div class="navbar">
+            <div><b>SITTA UT</b></div>
+            <div>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="stok.html">Stok</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="#" onclick="logout()">Logout</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="card">
+                <h2>Tracking Pengiriman</h2>
+
+                <input
+                    type="text"
+                    id="noDO"
+                    class="input"
+                    placeholder="Nomor DO"
+                />
+                <button class="btn" onclick="cariTracking()">Cari</button>
+
+                <div id="hasilTracking" style="margin-top: 20px"></div>
+            </div>
+        </div>
+
+        <script src="js/data.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>

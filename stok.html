@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Stok</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body onload="loadStok()">
+        <div class="navbar">
+            <div><b>SITTA UT</b></div>
+            <div>
+                <a href="dashboard.html">Dashboard</a>
+                <a href="stok.html">Stok</a>
+                <a href="tracking.html">Tracking</a>
+                <a href="#" onclick="logout()">Logout</a>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="card">
+                <h2>Data Stok</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Cover</th>
+                            <th>Kode</th>
+                            <th>Nama</th>
+                            <th>Stok</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableStok"></tbody>
+                </table>
+            </div>
+
+            <br />
+
+            <div class="card">
+                <h3>Tambah Stok</h3>
+
+                <input id="kode" class="input" placeholder="Kode" />
+                <input id="nama" class="input" placeholder="Nama" />
+                <input
+                    id="stok"
+                    class="input"
+                    type="number"
+                    placeholder="Stok"
+                />
+
+                <button class="btn" onclick="tambahStok()">Tambah</button>
+            </div>
+        </div>
+
+        <script src="js/data.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>

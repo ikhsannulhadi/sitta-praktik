@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+    <head>
+        <title>Login SITTA</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <div
+            class="container"
+            style="
+                height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            "
+        >
+            <div class="card" style="width: 350px;">
+                <h2 style="text-align: center; color: #005baa">SITTA UT</h2>
+
+                <input
+                    type="email"
+                    id="email"
+                    class="input"
+                    placeholder="E-Mail Kamu"
+                />
+                <input
+                    type="password"
+                    id="password"
+                    class="input"
+                    placeholder="Kata Sandi Kamu"
+                />
+
+                <button class="btn" onclick="login()">Login</button>
+
+                <p
+                    style="
+                        text-align: center;
+                        margin-top: 10px;
+                        font-size: 12px;
+                    "
+                >
+                    <a href="#" onclick="lupaPassword()">Lupa Password?</a> |
+                    <a href="#" onclick="daftar()">Daftar Disini</a>
+                </p>
+            </div>
+        </div>
+
+        <script src="js/data.js"></script>
+        <script src="js/script.js"></script>
+
+        <script>
+            function lupaPassword() {
+                alert("Maaf Fitur Lupa Password belum tersedia");
+            }
+
+            function daftar() {
+                alert("Maaf Fitur Daftar belum tersedia");
+            }
+        </script>
+</html>
